@@ -1,0 +1,15 @@
+{
+  "name": "jamrin-ecommerce",
+  "version": "1.0.0",
+  "description": "A modern, responsive e-commerce website for Jamrin Enterprise Ltd, featuring an admin panel for product management, Cloudinary for free image storage, and WhatsApp checkout integration.",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}
